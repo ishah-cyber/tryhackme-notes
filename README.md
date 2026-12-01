@@ -8,4 +8,5 @@ TryHackMe profile: [tryhackme.com/p/contact.ibmshah](https://tryhackme.com/p/con
 ## Rooms
 | # | Room | Status |
 |---|------|--------|
-| 01 | [Offensive Security Intro](01-offensive-security-intro.md) | Completed|
+| 01 | [Offensive Security Intro](01-offensive-security-intro.md) | Completed |
+| 02 | [Defensive Security Intro](02-defensive-security-intro.md) | Completed |
