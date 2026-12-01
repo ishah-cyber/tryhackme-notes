@@ -4,8 +4,8 @@ BSc IT student documenting hands-on cybersecurity learning, room by room.
 
 My notes while learning cybersecurity from scratch as a BSc IT student.
 
-TryHackMe profile: TryHackMe profile: [tryhackme.com/p/contact.ibmshah](https://tryhackme.com/p/contact.ibmshah)
+TryHackMe profile: [tryhackme.com/p/contact.ibmshah](https://tryhackme.com/p/contact.ibmshah)
 ## Rooms
 | # | Room | Status |
 |---|------|--------|
-| 01 | [Offensive Security Intro](01-offensive-security-intro.md) | completed|
+| 01 | [Offensive Security Intro](01-offensive-security-intro.md) | Completed|
