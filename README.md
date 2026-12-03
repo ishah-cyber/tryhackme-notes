@@ -1,4 +1,4 @@
-
+My notes while learning cybersecurity from scratch as a BSc IT student.
 
 # TryHackMe Notes
 
